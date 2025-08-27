@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AduSkin.Avalonia", "AduSkin.Avalonia\AduSkin.Avalonia.csproj", "{76BE588B-F522-9F1D-23D2-782547C29BA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AduSkin.Avalonia.Desktop", "AduSkin.Avalonia.Desktop\AduSkin.Avalonia.Desktop.csproj", "{AF9B59C5-E4DE-E4F3-36EE-17CE5A65ABAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76BE588B-F522-9F1D-23D2-782547C29BA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76BE588B-F522-9F1D-23D2-782547C29BA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76BE588B-F522-9F1D-23D2-782547C29BA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76BE588B-F522-9F1D-23D2-782547C29BA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF9B59C5-E4DE-E4F3-36EE-17CE5A65ABAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF9B59C5-E4DE-E4F3-36EE-17CE5A65ABAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF9B59C5-E4DE-E4F3-36EE-17CE5A65ABAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF9B59C5-E4DE-E4F3-36EE-17CE5A65ABAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B630DC91-09F0-4755-A877-9C8A343866C3}
+	EndGlobalSection
+EndGlobal

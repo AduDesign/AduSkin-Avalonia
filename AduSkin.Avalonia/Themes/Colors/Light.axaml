@@ -1,0 +1,57 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="Base.axaml" />
+        <ResourceDictionary>
+            <!--背景颜色-->
+            <Color x:Key="NormalBackgroundColor">#FFFFFF</Color>
+            <Color x:Key="NormalBackgroundColor05">#05FFFFFF</Color>
+            <Color x:Key="NormalBackgroundColor10">#10FFFFFF</Color>
+            <Color x:Key="NormalBackgroundColor30">#30FFFFFF</Color>
+            <Color x:Key="NormalBackgroundColor50">#50FFFFFF</Color>
+            
+            <!--文字颜色-->
+            <SolidColorBrush x:Key="NormalForeground" Color="#000000" />
+            <SolidColorBrush x:Key="MouseOverForeground" Color="#000000" />
+            <SolidColorBrush x:Key="PressedForeground" Color="#000000" />
+            <SolidColorBrush x:Key="SelectedForeground" Color="#000000" />
+            <SolidColorBrush x:Key="HighlightForeground" Color="#90000000" />
+            <SolidColorBrush x:Key="DisabledForeground" Color="#70000000" />
+            <SolidColorBrush x:Key="InputHintForeground" Color="#000000" />
+            <SolidColorBrush x:Key="TooltipForeground" Color="#000000" />
+
+            <!--图标色-->
+            <SolidColorBrush x:Key="NormalPathBrush" Color="{DynamicResource PrimaryColor}" />
+            <SolidColorBrush x:Key="MouseOverPathBrush" Color="{DynamicResource PrimaryColor}" />
+            <SolidColorBrush x:Key="PressedPathBrush" Color="{DynamicResource PrimaryColor}" Opacity=".9" />
+            <SolidColorBrush x:Key="SelectedPathBrush" Color="{DynamicResource PrimaryColor}" />
+            <SolidColorBrush x:Key="DisabledPathBrush" Color="{DynamicResource PrimaryColor}" />
+            <SolidColorBrush x:Key="PlaceHolderPathBrush" Color="{DynamicResource PrimaryColor}" />
+
+            <!--边框色-->
+            <SolidColorBrush x:Key="NormalBorderBrush" Color="#E6E6E6" />
+            <SolidColorBrush x:Key="MouseOverBorderBrush" Color="#FFE6E6E6" />
+            <SolidColorBrush x:Key="PressedBorderBrush" Color="#80000000" />
+            <SolidColorBrush x:Key="SelectedBorderBrush" Color="#90E6E6E6" />
+            <SolidColorBrush x:Key="DisabledBorderBrush" Color="#70000000" />
+            <SolidColorBrush x:Key="PanelBorderBrush" Color="#E6E6E6" />
+            <SolidColorBrush x:Key="SeparatorBrush" Color="#10000000" />
+
+            <!--背景色-->
+            <SolidColorBrush x:Key="NormalBackground" Color="{DynamicResource NormalBackgroundColor}" />
+            <SolidColorBrush x:Key="MouseOverBackground" Color="{DynamicResource BlackColor}" Opacity=".03" />
+            <SolidColorBrush x:Key="PressedBackground" Color="{DynamicResource BlackColor}" Opacity=".09" />
+            <SolidColorBrush x:Key="SelectedBackground" Color="{DynamicResource BlackColor}" Opacity=".06" />
+            <SolidColorBrush x:Key="PanelBackground" Color="{DynamicResource WhiteColor}" />
+            <SolidColorBrush x:Key="HighlightBackground" Color="#EA9590" />
+            <SolidColorBrush x:Key="AlternationIndex0Background" Color="#08000000"/>
+            <SolidColorBrush x:Key="AlternationIndex1Background" Color="#00000000" />
+            <SolidColorBrush x:Key="DisabledBackground" Color="#7FFFFFF0" />
+            <SolidColorBrush x:Key="TooltipBackground" Color="{DynamicResource NormalBackgroundColor}" />
+            <SolidColorBrush x:Key="WindowBackground" Color="#FFF" />
+            <SolidColorBrush x:Key="ScrollbarBackground" Color="#000000" Opacity="1" />
+            <SolidColorBrush x:Key="MosaicBrush" Color="#10EE796F" />
+            <SolidColorBrush x:Key="NormalPathBackground" Color="{DynamicResource PrimaryColor}" />
+        </ResourceDictionary>
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

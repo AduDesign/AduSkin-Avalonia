@@ -1,0 +1,54 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+     <!--默认透明-->
+    <SolidColorBrush x:Key="NormalTransparentBrush" Color="#00000000" />
+    <!--主色-->
+    <Color x:Key="PrimaryColor">#EE796F</Color>
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{DynamicResource PrimaryColor}"/>
+    <SolidColorBrush x:Key="PrimaryBrush05" Color="{DynamicResource PrimaryColor}" Opacity=".05"/>
+    <SolidColorBrush x:Key="PrimaryBrush10" Color="{DynamicResource PrimaryColor}" Opacity=".1"/>
+    <SolidColorBrush x:Key="PrimaryBrush30" Color="{DynamicResource PrimaryColor}" Opacity=".3"/>
+    <SolidColorBrush x:Key="PrimaryBrush50" Color="{DynamicResource PrimaryColor}" Opacity=".5"/>
+    <SolidColorBrush x:Key="PrimaryBrush70" Color="{DynamicResource PrimaryColor}" Opacity=".7"/>
+    <SolidColorBrush x:Key="PrimaryBrush90" Color="{DynamicResource PrimaryColor}" Opacity=".9"/>
+    <!--White-->
+    <Color x:Key="WhiteColor">White</Color>
+    <SolidColorBrush x:Key="NormalWhite" Color="{DynamicResource WhiteColor}" />
+    <SolidColorBrush x:Key="NormalWhite05" Color="{DynamicResource WhiteColor}" Opacity="0.05"/>
+    <SolidColorBrush x:Key="NormalWhite10" Color="{DynamicResource WhiteColor}" Opacity=".1"/>
+    <SolidColorBrush x:Key="NormalWhite30" Color="{DynamicResource WhiteColor}" Opacity=".3"/>
+    <SolidColorBrush x:Key="NormalWhite50" Color="{DynamicResource WhiteColor}" Opacity=".5"/>
+    <SolidColorBrush x:Key="NormalWhite70" Color="{DynamicResource WhiteColor}" Opacity=".7"/>
+    <SolidColorBrush x:Key="NormalWhite90" Color="{DynamicResource WhiteColor}" Opacity=".9"/>
+    <!--Black-->
+    <Color x:Key="BlackColor">Black</Color>
+    <SolidColorBrush x:Key="NormalBlack" Color="{DynamicResource BlackColor}"/>
+    <SolidColorBrush x:Key="NormalBlack05" Color="{DynamicResource BlackColor}" Opacity=".05"/>
+    <SolidColorBrush x:Key="NormalBlack08" Color="{DynamicResource BlackColor}" Opacity=".08"/>
+    <SolidColorBrush x:Key="NormalBlack10" Color="{DynamicResource BlackColor}" Opacity=".1"/>
+    <SolidColorBrush x:Key="NormalBlack15" Color="{DynamicResource BlackColor}" Opacity=".15"/>
+    <SolidColorBrush x:Key="NormalBlack20" Color="{DynamicResource BlackColor}" Opacity=".2"/>
+    <SolidColorBrush x:Key="NormalBlack30" Color="{DynamicResource BlackColor}" Opacity=".3"/>
+    <SolidColorBrush x:Key="NormalBlack50" Color="{DynamicResource BlackColor}" Opacity=".5"/>
+    <SolidColorBrush x:Key="NormalBlack70" Color="{DynamicResource BlackColor}" Opacity=".7"/>
+    <SolidColorBrush x:Key="NormalBlack90" Color="{DynamicResource BlackColor}" Opacity=".9"/>
+    <!--Red-->
+    <SolidColorBrush x:Key="NormalRed" Color="#FF4B52"/>
+    <!--Blue-->
+    <Color x:Key="BlueColor">#3399FF</Color>
+    <SolidColorBrush x:Key="NormalBlue" Color="{DynamicResource BlueColor}" />
+    <SolidColorBrush x:Key="NormalBlue10" Color="{DynamicResource BlueColor}" Opacity=".1"/>
+    <SolidColorBrush x:Key="NormalBlue80" Color="{DynamicResource BlueColor}" Opacity=".8"/>
+    <SolidColorBrush x:Key="NormalBlue90" Color="{DynamicResource BlueColor}" Opacity=".9"/>
+    <!--Green-->
+    <Color x:Key="GreenColor">#03DB6C</Color>
+    <SolidColorBrush x:Key="NormalGreen" Color="{DynamicResource GreenColor}"/>
+    <SolidColorBrush x:Key="NormalLightGreen" Color="{DynamicResource GreenColor}" Opacity=".2"/>
+
+    <!--状态颜色-->
+    <SolidColorBrush x:Key="InfoBrush" Color="#3399FF" />
+    <SolidColorBrush x:Key="WarnBrush" Color="#FF9900" />
+    <SolidColorBrush x:Key="ErrorBrush" Color="#FF5500" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="#61B891" />
+     
+</ResourceDictionary>
